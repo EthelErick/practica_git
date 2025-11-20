@@ -1,1 +1,1 @@
-version 1: texto inicial
+version 2: agrergo informacion
